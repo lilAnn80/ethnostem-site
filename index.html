@@ -6,7 +6,7 @@
     <title>EthnoSTEM™ — Where Kadazan Heritage Meets Future-Ready STEM</title>
     <meta name="description" content="Lilian Ainah Mathurin — Kadazan Culture Advocate, Primary Computing Educator, Children's Author & Founder of EthnoSTEM™. Explore Boos Tokou, Inai Lili STEM books, and teacher toolkits.">
     <!-- Official EthnoSTEM Logo Favicon -->
-    <link rel="icon" type="image/jpeg" href="ethnoSTEMlogo.jpg">
+    <link rel="icon" type="image/jpeg" href="ethnoSTEM logo.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -239,7 +239,7 @@
                 <a href="#about" class="flex items-center gap-4 group">
                     <!-- Official EthnoSTEM Logo (ethnoSTEMlogo.jpg from repository root) -->
                     <div class="w-16 h-16 sm:w-[74px] sm:h-[74px] rounded-md bg-[#141210] border border-[#C9932C]/60 shadow-md overflow-hidden flex items-center justify-center flex-shrink-0 group-hover:border-[#C9932C] transition">
-                        <img src="ethnoSTEMlogo.jpg" alt="EthnoSTEM™ Logo" class="w-full h-full object-cover">
+                        <img src="ethnoSTEM logo.jpg" alt="EthnoSTEM™ Logo" class="w-full h-full object-cover">
                     </div>
                     <div>
                         <div class="font-serif-ethno text-xl sm:text-2xl font-bold tracking-tight text-[#181614]">
@@ -328,11 +328,11 @@
                     <!-- Center Column: Founder Profile Card (Loads assets/lilian-founder.jpg if present, or renders Kadazan Papar Founder Crest) -->
                     <div id="heroPhotoCol" class="lg:col-span-3">
                         <div class="relative rounded-lg overflow-hidden border border-[#C9932C]/50 shadow-md bg-[#181614] aspect-[4/3] lg:aspect-[4/4.4] flex flex-col justify-between">
-                            <!-- Real Photo Layer (Set founderPhotoUrl in ETHNOSTEM_SITE_CONFIG or place assets/lilian-founder.jpg in repo) -->
-                            <img id="founderPhotoImg" src="assets/lilian-founder.jpg" alt="Lilian Ainah Mathurin — Founder of EthnoSTEM" class="w-full h-full object-cover hidden" onload="this.classList.remove('hidden'); document.getElementById('founderCrestFallback').classList.add('hidden');" onerror="this.classList.add('hidden');">
+                            <!-- Real Photo Layer -->
+                            <img id="founderPhotoImg" src="Lilian's Profile Picture.jpg" alt="Lilian Ainah Mathurin — Founder of EthnoSTEM" class="w-full h-full object-cover object-top" onerror="this.classList.add('hidden'); document.getElementById('founderCrestFallback').classList.remove('hidden');">
 
-                            <!-- Kadazan Papar Heritage & Founder Emblem Card (Shown automatically until you add assets/lilian-founder.jpg) -->
-                            <div id="founderCrestFallback" class="w-full h-full p-4 flex flex-col items-center justify-between text-center bg-gradient-to-b from-[#231E1A] via-[#181614] to-[#12100E]">
+                            <!-- Kadazan Papar Heritage & Founder Emblem Card (Fallback only if photo fails to load) -->
+                            <div id="founderCrestFallback" class="hidden w-full h-full p-4 flex flex-col items-center justify-between text-center bg-gradient-to-b from-[#231E1A] via-[#181614] to-[#12100E]">
                                 <div class="w-full flex items-center justify-center gap-1.5 pt-1">
                                     <span class="h-px flex-grow bg-[#C9932C]/30"></span>
                                     <span class="w-2 h-2 rotate-45 bg-[#9E3B24] border border-[#E5B84B]"></span>
@@ -467,39 +467,10 @@
                                     </a>
                                 </div>
 
-                                <!-- Right Thumbnail: Boos Tokou Interactive Lexicon UI Preview -->
-                                <div class="sm:col-span-5">
-                                    <a href="https://boostokou.ethnostem.my" target="_blank" rel="noopener" class="block rounded-md overflow-hidden border border-[#2C2825] bg-[#181614] shadow-md hover:border-[#C9932C] transition">
-                                        <div class="bg-[#231F1C] px-2 py-1.5 flex items-center gap-1 border-b border-stone-700">
-                                            <span class="w-2 h-2 rounded-full bg-[#9E3B24]"></span>
-                                            <span class="w-2 h-2 rounded-full bg-[#C9932C]"></span>
-                                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                                            <span class="text-[8px] font-mono-tech text-[#E5B84B] ml-1">Boos Tokou</span>
-                                        </div>
-                                        <div class="p-2.5 bg-[#FBF9F5] text-[#181614]">
-                                            <div class="text-[9px] font-serif-ethno font-bold text-[#9E3B24] mb-1">Kadazan Papar Lexicon</div>
-                                            <div class="bg-white border border-[#E8DFCA] rounded px-1.5 py-0.5 text-[7px] text-[#78716C] mb-2">
-                                                Search Kadazan, English, Malay...
-                                            </div>
-                                            <div class="space-y-1 text-[7.5px] font-mono-tech">
-                                                <div class="flex justify-between border-b border-[#EFE7D6] pb-0.5">
-                                                    <span class="font-semibold">kopivosian</span>
-                                                    <span class="text-[#8A6218]">[Greetings]</span>
-                                                </div>
-                                                <div class="flex justify-between border-b border-[#EFE7D6] pb-0.5">
-                                                    <span class="font-semibold">linangkit</span>
-                                                    <span class="text-[#9E3B24]">[Patterns]</span>
-                                                </div>
-                                                <div class="flex justify-between border-b border-[#EFE7D6] pb-0.5">
-                                                    <span class="font-semibold">siung</span>
-                                                    <span class="text-[#8A6218]">[Attire]</span>
-                                                </div>
-                                                <div class="flex justify-between">
-                                                    <span class="font-semibold">bambangan</span>
-                                                    <span class="text-[#9E3B24]">[Flora]</span>
-                                                </div>
-                                            </div>
-                                        </div>
+                                <!-- Right Thumbnail: Boos Tokou Dictionary Preview -->
+                                <div class="sm:col-span-5 flex justify-center">
+                                    <a href="https://boostokou.ethnostem.my" target="_blank" rel="noopener" class="block w-full rounded-md overflow-hidden border border-[#E8DFCA] bg-[#FBF9F5] shadow-sm hover:border-[#C9932C] transition">
+                                        <img id="boosTokouThumbImg" src="boostokou.png" alt="Boos Tokou Kadazan Papar Dictionary" class="w-full h-auto object-cover">
                                     </a>
                                 </div>
                             </div>
@@ -527,11 +498,11 @@
                                     </a>
                                 </div>
 
-                                <!-- Right Thumbnail: Loads assets/inai-lili-cover.jpg if present, or renders Kadazan Papar Inai Lili SVG -->
+                                <!-- Right Thumbnail: Inai Lili STEM Book Series -->
                                 <div class="sm:col-span-5 flex justify-center">
-                                    <div class="w-full max-w-[148px] rounded-md overflow-hidden border border-[#E8DFCA] bg-gradient-to-b from-[#F5EFE2] to-[#E9DEC8] p-1.5 shadow-inner">
-                                        <img id="inaiLiliCoverImg" src="assets/inai-lili-cover.jpg" alt="Inai Lili Volume 1 Book Cover" class="w-full h-auto rounded hidden" onload="this.classList.remove('hidden'); document.getElementById('inaiLiliSvgFallback').classList.add('hidden');" onerror="this.classList.add('hidden');">
-                                        <svg id="inaiLiliSvgFallback" viewBox="0 0 160 205" class="w-full h-auto" role="img" aria-label="Inai Lili in Kadazan Papar Attire">
+                                    <div class="w-full max-w-[160px] rounded-md overflow-hidden border border-[#E8DFCA] bg-[#F5EFE2] shadow-sm">
+                                        <img id="inaiLiliCoverImg" src="stembook series.png" alt="Inai Lili STEM Book Series" class="w-full h-auto object-cover" onerror="this.classList.add('hidden'); document.getElementById('inaiLiliSvgFallback').classList.remove('hidden');">
+                                        <svg id="inaiLiliSvgFallback" viewBox="0 0 160 205" class="hidden w-full h-auto" role="img" aria-label="Inai Lili in Kadazan Papar Attire">
                                             <path d="M80 28 C75 16 77 7 80 2 C83 7 85 16 80 28 Z" fill="#FFFFFF" stroke="#E8DFCA" stroke-width="0.8"/>
                                             <circle cx="80" cy="29" r="6.5" fill="#9E3B24" stroke="#E5B84B" stroke-width="1"/>
                                             <circle cx="80" cy="29" r="3" fill="#C84B31"/>
@@ -592,28 +563,10 @@
                                     </a>
                                 </div>
 
-                                <!-- Right Thumbnail: Google Slides + SlideVoice Extension Preview -->
-                                <div class="sm:col-span-5">
-                                    <a href="https://ethnostem.gumroad.com/" target="_blank" rel="noopener" class="block rounded-md border border-[#E8DFCA] bg-[#FBF9F5] p-2 shadow-inner hover:border-[#C9932C] transition">
-                                        <div class="bg-white rounded border border-stone-200 p-2">
-                                            <div class="flex items-center gap-1 mb-1.5">
-                                                <span class="w-2 h-2 rounded-full bg-[#9E3B24]"></span>
-                                                <span class="w-2 h-2 rounded-full bg-[#C9932C]"></span>
-                                                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                                                <span class="text-[8px] font-mono-tech text-stone-400 ml-1">Slides + AI</span>
-                                            </div>
-                                            <div class="bg-[#181614] text-[#E5B84B] rounded p-2 text-center mb-1.5 border border-[#C9932C]/40">
-                                                <div class="text-[8px] font-serif-ethno tracking-wide">ETHNOSTEM DECK</div>
-                                                <div class="h-1 w-10 bg-gradient-to-r from-[#9E3B24] to-[#C9932C] mx-auto mt-1 rounded"></div>
-                                            </div>
-                                            <div class="bg-[#F5EFE2] border border-[#C9932C]/40 rounded p-1.5">
-                                                <div class="text-[8px] font-bold text-[#181614]">SlideVoice Engine</div>
-                                                <div class="text-[7px] text-[#57524C] mt-0.5">Audio + Context Translation</div>
-                                                <div class="mt-1 bg-[#9E3B24] text-white text-[7px] font-semibold text-center py-0.5 rounded">
-                                                    Play Slide Audio
-                                                </div>
-                                            </div>
-                                        </div>
+                                <!-- Right Thumbnail: SlideVoice & Classroom Toolkits -->
+                                <div class="sm:col-span-5 flex justify-center">
+                                    <a href="https://ethnostem.gumroad.com/" target="_blank" rel="noopener" class="block w-full rounded-md overflow-hidden border border-[#E8DFCA] bg-[#FBF9F5] shadow-sm hover:border-[#C9932C] transition">
+                                        <img id="slideVoiceThumbImg" src="slidevoicetoolkit.png" alt="SlideVoice & Teacher Toolkits" class="w-full h-auto object-cover">
                                     </a>
                                 </div>
                             </div>
@@ -666,11 +619,11 @@
                                     </a>
                                 </div>
 
-                                <!-- Book Cover Thumbnail (Loads assets/kadazan-in-her-heart.jpg if uploaded, or shows styled cover mockup) -->
+                                <!-- Book Cover Thumbnail -->
                                 <div class="sm:col-span-5 flex justify-center">
-                                    <a href="https://www.amazon.com/dp/B0CNQ9QXR6" target="_blank" rel="noopener" class="block w-28 sm:w-full max-w-[122px] rounded-md overflow-hidden border border-[#C9932C] shadow-md hover:scale-[1.02] transition">
-                                        <img id="kadazanBookCoverImg" src="assets/kadazan-in-her-heart.jpg" alt="Kadazan In Her Heart by Lilian Daim" class="w-full h-auto object-cover hidden" onload="this.classList.remove('hidden'); document.getElementById('kadazanBookFallback').classList.add('hidden');" onerror="this.classList.add('hidden');">
-                                        <div id="kadazanBookFallback" class="aspect-[3/4] bg-[#181614] p-3 flex flex-col justify-between">
+                                    <a href="https://www.amazon.com/dp/B0CNQ9QXR6" target="_blank" rel="noopener" class="block w-28 sm:w-full max-w-[132px] rounded-md overflow-hidden border border-[#C9932C] shadow-md hover:scale-[1.02] transition">
+                                        <img id="kadazanBookCoverImg" src="kadazaninherheart.png" alt="Kadazan In Her Heart by Lilian Daim" class="w-full h-auto object-cover" onerror="this.classList.add('hidden'); document.getElementById('kadazanBookFallback').classList.remove('hidden');">
+                                        <div id="kadazanBookFallback" class="hidden aspect-[3/4] bg-[#181614] p-3 flex flex-col justify-between">
                                             <div class="flex items-center justify-between">
                                                 <span class="text-[7px] font-mono-tech text-[#E5B84B] uppercase">Amazon</span>
                                                 <span class="w-2 h-2 rotate-45 bg-[#9E3B24] border border-[#E5B84B]"></span>
@@ -711,11 +664,11 @@
                                     </a>
                                 </div>
 
-                                <!-- Book Cover Thumbnail (Loads assets/sabah-serenity-coloring.jpg if uploaded, or shows styled cover mockup) -->
+                                <!-- Book Cover Thumbnail -->
                                 <div class="sm:col-span-5 flex justify-center">
-                                    <a href="https://www.amazon.com/dp/B0DPQPNRXN" target="_blank" rel="noopener" class="block w-28 sm:w-full max-w-[122px] rounded-md overflow-hidden border border-[#9E3B24]/60 shadow-md hover:scale-[1.02] transition">
-                                        <img id="sabahColoringCoverImg" src="assets/sabah-serenity-coloring.jpg" alt="Mindfulness Coloring Book: Sabah Serenity by Lilian Daim" class="w-full h-auto object-cover hidden" onload="this.classList.remove('hidden'); document.getElementById('sabahColoringFallback').classList.add('hidden');" onerror="this.classList.add('hidden');">
-                                        <div id="sabahColoringFallback" class="aspect-[3/4] bg-[#F5EFE2] p-3 flex flex-col justify-between">
+                                    <a href="https://www.amazon.com/dp/B0DPQPNRXN" target="_blank" rel="noopener" class="block w-28 sm:w-full max-w-[132px] rounded-md overflow-hidden border border-[#9E3B24]/60 shadow-md hover:scale-[1.02] transition">
+                                        <img id="sabahColoringCoverImg" src="sabahancolouring.png" alt="Mindfulness Coloring Book: Sabah Serenity by Lilian Daim" class="w-full h-auto object-cover" onerror="this.classList.add('hidden'); document.getElementById('sabahColoringFallback').classList.remove('hidden');">
+                                        <div id="sabahColoringFallback" class="hidden aspect-[3/4] bg-[#F5EFE2] p-3 flex flex-col justify-between">
                                             <div class="flex items-center justify-between">
                                                 <span class="text-[7px] font-mono-tech text-[#9E3B24] uppercase font-semibold">Mindfulness</span>
                                                 <span class="w-2 h-2 rotate-45 bg-[#C9932C]"></span>
@@ -741,12 +694,21 @@
                                 <span class="tech-badge">[FREE COMMUNITY EBOOK]</span>
                                 <span class="text-[11px] font-mono-tech text-[#8A6218] font-semibold">Interactive Flipbook</span>
                             </div>
-                            <h3 class="font-serif-ethno text-xl font-bold text-[#181614] mb-2">
-                                Kanou Moboos Kadazan
-                            </h3>
-                            <p class="text-xs sm:text-sm text-[#3D3833] leading-relaxed mb-4">
-                                Start speaking everyday Kadazan with your family and classroom. Read our complimentary interactive digital phrasebook and audio-visual vocabulary guide.
-                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center mb-3">
+                                <div class="sm:col-span-7">
+                                    <h3 class="font-serif-ethno text-xl font-bold text-[#181614] leading-snug mb-2">
+                                        Kanou Moboos Kadazan
+                                    </h3>
+                                    <p class="text-xs sm:text-sm text-[#3D3833] leading-relaxed">
+                                        Start speaking everyday Kadazan with your family and classroom. Read our complimentary interactive digital phrasebook and audio-visual vocabulary guide.
+                                    </p>
+                                </div>
+                                <div class="sm:col-span-5 flex justify-center">
+                                    <a href="https://read.bookcreator.com/Y6ZwKGD8GwU8rzuNVRouFUsnNa42/RkLa7cgOSdennq9HnUtFmw" target="_blank" rel="noopener" class="block w-28 sm:w-full max-w-[132px] rounded-md overflow-hidden border border-[#C9932C]/70 shadow-md hover:scale-[1.02] transition">
+                                        <img id="freeEbookCoverImg" src="kanoumobooskadazan.png" alt="Kanou Moboos Kadazan Free eBook" class="w-full h-auto object-cover">
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                         <div class="flex items-center justify-between gap-3 pt-3 border-t border-[#EFE7D6]">
                             <a id="btnFreeEbook" href="https://read.bookcreator.com/Y6ZwKGD8GwU8rzuNVRouFUsnNa42/RkLa7cgOSdennq9HnUtFmw" target="_blank" rel="noopener" class="btn-soft-gold text-xs py-2 px-4">
@@ -804,10 +766,13 @@
     <script id="ethnostemConfigScript">
         window.ETHNOSTEM_SITE_CONFIG = {
             "images": {
-                "founderPhotoUrl": "assets/lilian-founder.jpg",
-                "inaiLiliCoverUrl": "assets/inai-lili-cover.jpg",
-                "kadazanBookCoverUrl": "assets/kadazan-in-her-heart.jpg",
-                "sabahColoringCoverUrl": "assets/sabah-serenity-coloring.jpg"
+                "founderPhotoUrl": "Lilian's Profile Picture.jpg",
+                "boosTokouThumbUrl": "boostokou.png",
+                "inaiLiliCoverUrl": "stembook series.png",
+                "slideVoiceThumbUrl": "slidevoicetoolkit.png",
+                "kadazanBookCoverUrl": "kadazaninherheart.png",
+                "freeEbookCoverUrl": "kanoumobooskadazan.png",
+                "sabahColoringCoverUrl": "sabahancolouring.png"
             },
             "links": {
                 "boosTokouUrl": "https://boostokou.ethnostem.my",
@@ -850,8 +815,11 @@
 
             if (cfg.images) {
                 setImg('founderPhotoImg', cfg.images.founderPhotoUrl);
+                setImg('boosTokouThumbImg', cfg.images.boosTokouThumbUrl);
                 setImg('inaiLiliCoverImg', cfg.images.inaiLiliCoverUrl);
+                setImg('slideVoiceThumbImg', cfg.images.slideVoiceThumbUrl);
                 setImg('kadazanBookCoverImg', cfg.images.kadazanBookCoverUrl);
+                setImg('freeEbookCoverImg', cfg.images.freeEbookCoverUrl);
                 setImg('sabahColoringCoverImg', cfg.images.sabahColoringCoverUrl);
             }
 
